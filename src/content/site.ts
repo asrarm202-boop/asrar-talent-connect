@@ -7,6 +7,7 @@ export const profile = {
   experience: "7+ Years of Experience",
   tagline: "Connecting Exceptional Talent With Outstanding Opportunities.",
   company: "Origin Tek Solutions",
+  photoAlt: "Portrait of Muhammad Asrar Ali",
 };
 
 export const heroHighlights = [

@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import portrait from "@/assets/muhammad-asrar-ali-portrait.jpg.asset.json";
 import { Reveal } from "@/components/site/Reveal";
 import { SocialLinks } from "@/components/site/SocialLinks";
 import {
@@ -211,16 +212,21 @@ function Hero() {
               className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full border border-dashed border-primary/30 animate-spin-slow"
               aria-hidden="true"
             />
-            <div className="flex items-center gap-4">
-              <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gradient-primary font-display text-2xl font-bold text-primary-foreground shadow-glow">
-                {profile.initials}
-              </span>
-              <div className="min-w-0">
+            <div className="relative overflow-hidden rounded-2xl border border-primary/30 shadow-glow">
+              <img
+                src={portrait.url}
+                alt={profile.photoAlt}
+                width={1536}
+                height={1536}
+                fetchPriority="high"
+                className="aspect-square w-full object-cover object-top"
+              />
+              <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-surface-deep via-surface-deep/70 to-transparent px-5 pb-4 pt-16">
                 <p className="truncate font-display text-lg font-semibold">{profile.name}</p>
                 <p className="text-sm text-muted-foreground">{profile.role}</p>
               </div>
             </div>
-            <dl className="mt-7 grid gap-3">
+            <dl className="mt-5 grid gap-3">
               {heroHighlights.map((h) => (
                 <div
                   key={h.label}
