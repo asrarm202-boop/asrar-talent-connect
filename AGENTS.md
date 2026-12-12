@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All visible site copy and contact details live in `src/content/site.ts`; components read from it and hold no hard-coded text. Why: the owner wants every section editable in one place.
+- The site is dark-only: dark values sit on `:root` in `src/styles.css`, no theme toggle. Why: the brand is navy/black.
