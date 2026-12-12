@@ -71,6 +71,7 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-primary-glow: var(--primary-glow);
+  --color-cyan: var(--cyan);
   --color-surface-deep: var(--surface-deep);
   --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
@@ -87,7 +88,8 @@
   --popover-foreground: oklch(0.965 0.008 250);
   --primary: oklch(0.74 0.14 235);
   --primary-foreground: oklch(0.13 0.03 262);
-  --primary-glow: oklch(0.6 0.19 262);
+  --primary-glow: oklch(0.58 0.22 264);
+  --cyan: oklch(0.84 0.13 200);
   --secondary: oklch(0.22 0.045 262);
   --secondary-foreground: oklch(0.965 0.008 250);
   --muted: oklch(0.2 0.04 262);
@@ -100,8 +102,8 @@
   --input: oklch(1 0 0 / 14%);
   --ring: oklch(0.74 0.14 235);
   --surface-deep: oklch(0.085 0.02 262);
-  --gradient-primary: linear-gradient(135deg, var(--primary), var(--primary-glow));
-  --gradient-text: linear-gradient(100deg, oklch(0.97 0.01 250) 10%, var(--primary) 60%, var(--primary-glow));
+  --gradient-primary: linear-gradient(135deg, var(--cyan), var(--primary) 45%, var(--primary-glow));
+  --gradient-text: linear-gradient(100deg, oklch(0.97 0.01 250) 5%, var(--cyan) 45%, var(--primary) 75%, var(--primary-glow));
   --shadow-glow: 0 18px 50px -18px color-mix(in oklab, var(--primary) 55%, transparent);
   --shadow-card: 0 24px 60px -30px oklch(0 0 0 / 80%);
   --chart-1: oklch(0.488 0.243 264.376);
@@ -199,6 +201,12 @@
   box-shadow: var(--shadow-glow);
 }
 
+@utility glass {
+  background-color: color-mix(in oklab, var(--card) 55%, transparent);
+  backdrop-filter: blur(18px);
+  border: 1px solid oklch(1 0 0 / 10%);
+}
+
 @utility shadow-card {
   box-shadow: var(--shadow-card);
 }
@@ -255,6 +263,10 @@
   animation: float-slow 9s ease-in-out infinite;
 }
 
+.animate-float-chip {
+  animation: float-slow 7s ease-in-out infinite;
+}
+
 .animate-spin-slow {
   animation: spin-slow 40s linear infinite;
 }
@@ -275,6 +287,7 @@
   }
 
   .animate-float-slow,
+  .animate-float-chip,
   .animate-spin-slow,
   .animate-fade-up {
     animation: none;
