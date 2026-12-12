@@ -3,7 +3,8 @@
 export const profile = {
   name: "Muhammad Asrar Ali",
   initials: "MA",
-  role: "Senior Technical Recruiter",
+  role: "Lead Technical Recruiter | US IT Recruitment & Talent Acquisition",
+  roleShort: "Lead Technical Recruiter",
   experience: "7+ Years of Experience",
   tagline: "Connecting Exceptional Talent With Outstanding Opportunities.",
   company: "Origin Tek Solutions",
@@ -20,7 +21,7 @@ export const about = {
   eyebrow: "About Me",
   heading: "A recruiter who understands technology and the people behind it.",
   paragraphs: [
-    "I'm Muhammad Asrar Ali, a Senior Technical Recruiter at Origin Tek Solutions with 7+ years of experience in US IT recruitment and talent acquisition.",
+    "I'm Muhammad Asrar Ali, a Lead Technical Recruiter at Origin Tek Solutions with 7+ years of experience in US IT recruitment and talent acquisition.",
     "My work covers the full hiring journey: understanding the requirement, sourcing and screening candidates, and coordinating every step through to follow-up. I focus on matching the right technical skills with the right opportunity.",
   ],
   focusAreas: [
@@ -84,7 +85,7 @@ export const recruitmentProcess = {
 export const experience = {
   eyebrow: "Experience",
   heading: "7+ Years of Technical Recruitment Experience.",
-  role: "Senior Technical Recruiter",
+  role: "Lead Technical Recruiter | US IT Recruitment & Talent Acquisition",
   company: "Origin Tek Solutions",
   summary:
     "US IT recruitment and talent acquisition, covering candidate sourcing, screening and end-to-end recruitment.",

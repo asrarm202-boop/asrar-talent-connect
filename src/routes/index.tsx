@@ -40,7 +40,7 @@ import {
 } from "@/content/site";
 
 const title = `${profile.name} | ${profile.role}`;
-const description = `${profile.role} at ${profile.company} with 7+ years of experience in US IT recruitment and talent acquisition.`;
+const description = `${profile.roleShort} at ${profile.company} with 7+ years of experience in US IT recruitment and talent acquisition.`;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -178,7 +178,9 @@ function Hero() {
           </h1>
           <p className="mt-4 font-display text-xl font-medium text-foreground sm:text-2xl">
             {profile.role}
-            <span className="text-muted-foreground"> · {profile.company}</span>
+            <span className="mt-1 block text-lg text-muted-foreground sm:text-xl">
+              {profile.company}
+            </span>
           </p>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
             “{profile.tagline}”
