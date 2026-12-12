@@ -24,6 +24,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/site/Reveal";
+import { SocialLinks } from "@/components/site/SocialLinks";
 import {
   about,
   contact,
@@ -33,6 +34,7 @@ import {
   navLinks,
   profile,
   recruitmentProcess,
+  socialHeading,
   technicalExpertise,
 } from "@/content/site";
 
@@ -460,6 +462,10 @@ function Contact() {
                 </a>
               </Button>
             </div>
+            <p className="mt-8 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+              {socialHeading}
+            </p>
+            <SocialLinks className="mt-3" />
           </Reveal>
         </div>
 
@@ -505,6 +511,7 @@ function Footer() {
           <p className="mt-3 text-sm text-muted-foreground">
             {profile.role} · {profile.company}
           </p>
+          <SocialLinks className="mt-5" />
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2" aria-label="Footer">
           {navLinks.map((l) => (

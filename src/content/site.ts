@@ -110,3 +110,16 @@ export const navLinks = [
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
+
+// Social profiles shown in the contact section and footer. "icon" must be linkedin, instagram or snapchat.
+export const socialLinks: { label: string; icon: "linkedin" | "instagram" | "snapchat"; href: string }[] = [
+  {
+    label: "LinkedIn",
+    icon: "linkedin",
+    href: "https://www.linkedin.com/in/muhammad-asrar-ali-57a942298/",
+  },
+  { label: "Instagram", icon: "instagram", href: "https://www.instagram.com/asrar_ali_99/" },
+  { label: "Snapchat", icon: "snapchat", href: "https://www.snapchat.com/add/asrarali19" },
+];
+
+export const socialHeading = "Find me on";
