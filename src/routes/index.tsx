@@ -222,11 +222,7 @@ function Hero() {
 
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 sm:pt-20 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:pb-28 lg:pt-24">
         <div className="animate-fade-up">
-          <p className="inline-flex items-center gap-2 rounded-full border border-cyan/30 bg-cyan/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-cyan">
-            <span className="h-1.5 w-1.5 rounded-full bg-cyan" />
-            {profile.experience}
-          </p>
-          <h1 className="mt-6 text-[2.5rem] font-bold uppercase leading-[1.05] sm:text-6xl lg:text-[4.25rem]">
+          <h1 className="text-[2.5rem] font-bold uppercase leading-[1.05] sm:text-6xl lg:text-[4.25rem]">
             <span className="text-gradient">{profile.name}</span>
           </h1>
           <p className="mt-5 font-display text-xl font-semibold uppercase tracking-[0.12em] text-foreground sm:text-2xl">
@@ -569,17 +565,8 @@ function Experience() {
                 className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-primary-glow/20 blur-3xl"
                 aria-hidden="true"
               />
-              <div className="relative grid gap-8 md:grid-cols-[auto_minmax(0,1fr)] md:items-start md:gap-12">
-                <div>
-                  <p className="font-display text-7xl font-bold leading-none text-gradient sm:text-8xl">
-                    {experience.durationValue}
-                  </p>
-                  <p className="mt-2 text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
-                    {experience.durationLabel}
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-cyan">{experience.totalLabel}</p>
-                </div>
-                <div className="min-w-0 md:border-l md:border-border md:pl-12">
+              <div className="relative grid gap-8">
+                <div className="min-w-0">
                   <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
                     {experience.currentLabel}
                   </p>
@@ -591,7 +578,7 @@ function Experience() {
                     {experience.role}
                   </h3>
                 </div>
-                <div className="min-w-0 border-t border-border pt-8 md:col-span-2">
+                <div className="min-w-0 border-t border-border pt-8">
                   <p className="max-w-3xl text-base leading-relaxed text-muted-foreground">
                     {experience.summary}
                   </p>
@@ -605,9 +592,6 @@ function Experience() {
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-                    {experience.tenureNote}
-                  </p>
                 </div>
               </div>
             </div>

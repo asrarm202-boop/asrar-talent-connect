@@ -7,7 +7,6 @@ export const profile = {
   role: "Lead Technical Recruiter | US IT Recruitment | Talent Acquisition",
   roleShort: "Lead Technical Recruiter",
   subtitle: "US IT Recruitment | Talent Acquisition | Technical Hiring",
-  experience: "5+ Years of Experience",
   tagline: "Connecting Exceptional Talent With Outstanding Opportunities.",
   company: "Origin Tek Solutions",
   photoAlt: "Portrait of Muhammad Asrar Ali",
@@ -16,7 +15,7 @@ export const profile = {
 export const seo = {
   title: "Muhammad Asrar Ali | Lead Technical Recruiter | US IT Recruitment | Talent Acquisition",
   description:
-    "Muhammad Asrar Ali is a Lead Technical Recruiter with 5+ years of total professional experience in US IT recruitment, technical sourcing, screening and talent acquisition, currently at Origin Tek Solutions.",
+    "Muhammad Asrar Ali is a Lead Technical Recruiter at Origin Tek Solutions, working in US IT recruitment, technical sourcing, screening and talent acquisition.",
 };
 
 export const hero = {
@@ -29,7 +28,6 @@ export const hero = {
 };
 
 export const heroHighlights = [
-  { value: "5+", label: "Years of total experience" },
   { value: "US IT", label: "Recruitment focus" },
   { value: "Full-Cycle", label: "Recruitment delivery" },
 ];
@@ -38,7 +36,7 @@ export const about = {
   eyebrow: "About Me",
   heading: "A recruiter who understands technology and the people behind it.",
   paragraphs: [
-    "I'm Muhammad Asrar Ali, a Lead Technical Recruiter with 5+ years of total professional experience in US IT recruitment and IT talent acquisition. I currently work at Origin Tek Solutions.",
+    "I'm Muhammad Asrar Ali, a Lead Technical Recruiter at Origin Tek Solutions, working in US IT recruitment and IT talent acquisition.",
     "I work across the full recruitment cycle: analyzing job descriptions, sourcing and screening technical talent, evaluating resumes, marketing candidates, managing submissions and coordinating interviews through to offer follow-up.",
     "My approach combines Boolean and X-Ray searches, ATS platforms and structured recruitment workflows with clear vendor and client communication and lasting candidate relationships, so every recruitment pipeline stays organized and moving.",
   ],
@@ -63,7 +61,7 @@ export const about = {
 
 export const coreExpertise = {
   eyebrow: "Core Expertise",
-  heading: "Recruitment skills built over 5+ years.",
+  heading: "Recruitment skills for US IT hiring.",
   items: [
     { title: "US IT Recruitment", description: "Hiring for technology roles across the US IT market." },
     { title: "Technical Recruiting", description: "Understanding technical requirements and the skills behind them." },
@@ -183,15 +181,8 @@ export const strengths = {
 
 export const experience = {
   eyebrow: "Professional Experience",
-  heading: "5+ Years of Technical Recruitment Experience.",
-  durationValue: "5+",
-  durationLabel: "Years",
-  // Shown under the figure: 5+ years is the total career figure, not tenure at the company below.
-  totalLabel: "Total professional experience",
+  heading: "Technical Recruitment Experience.",
   currentLabel: "Current position",
-  // Clarifies that the total figure is not a statement of time spent at the current company.
-  tenureNote:
-    "5+ years is my total professional experience in technical recruitment. It is not a statement of my tenure at Origin Tek Solutions.",
   role: "Lead Technical Recruiter",
   company: "Origin Tek Solutions",
   summary:
