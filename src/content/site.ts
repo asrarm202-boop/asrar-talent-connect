@@ -16,7 +16,7 @@ export const profile = {
 export const seo = {
   title: "Muhammad Asrar Ali | Lead Technical Recruiter | US IT Recruitment | Talent Acquisition",
   description:
-    "Muhammad Asrar Ali is a Lead Technical Recruiter at Origin Tek Solutions with 5+ years of experience in US IT recruitment, technical sourcing, screening and talent acquisition.",
+    "Muhammad Asrar Ali is a Lead Technical Recruiter with 5+ years of total professional experience in US IT recruitment, technical sourcing, screening and talent acquisition, currently at Origin Tek Solutions.",
 };
 
 export const hero = {
@@ -29,7 +29,7 @@ export const hero = {
 };
 
 export const heroHighlights = [
-  { value: "5+", label: "Years of experience" },
+  { value: "5+", label: "Years of total experience" },
   { value: "US IT", label: "Recruitment focus" },
   { value: "Full-Cycle", label: "Recruitment delivery" },
 ];
@@ -38,7 +38,7 @@ export const about = {
   eyebrow: "About Me",
   heading: "A recruiter who understands technology and the people behind it.",
   paragraphs: [
-    "I'm Muhammad Asrar Ali, a Lead Technical Recruiter at Origin Tek Solutions with 5+ years of experience in US IT recruitment and IT talent acquisition.",
+    "I'm Muhammad Asrar Ali, a Lead Technical Recruiter with 5+ years of total professional experience in US IT recruitment and IT talent acquisition. I currently work at Origin Tek Solutions.",
     "I work across the full recruitment cycle: analyzing job descriptions, sourcing and screening technical talent, evaluating resumes, marketing candidates, managing submissions and coordinating interviews through to offer follow-up.",
     "My approach combines Boolean and X-Ray searches, ATS platforms and structured recruitment workflows with clear vendor and client communication and lasting candidate relationships, so every recruitment pipeline stays organized and moving.",
   ],
@@ -158,7 +158,7 @@ export const recruitmentProcess = {
     { title: "Interview Coordination", description: "Scheduling and supporting both sides through interviews." },
     { title: "Feedback Follow-up", description: "Collecting and sharing feedback after each round." },
     { title: "Offer Coordination", description: "Supporting communication through the offer stage." },
-    { title: "Joining Follow-up", description: "Staying in touch through to the joining date." },
+    { title: "Joining / Onboarding Follow-up", description: "Staying in touch through joining and onboarding." },
   ],
 };
 
@@ -186,6 +186,12 @@ export const experience = {
   heading: "5+ Years of Technical Recruitment Experience.",
   durationValue: "5+",
   durationLabel: "Years",
+  // Shown under the figure: 5+ years is the total career figure, not tenure at the company below.
+  totalLabel: "Total professional experience",
+  currentLabel: "Current position",
+  // Clarifies that the total figure is not a statement of time spent at the current company.
+  tenureNote:
+    "5+ years is my total professional experience in technical recruitment. It is not a statement of my tenure at Origin Tek Solutions.",
   role: "Lead Technical Recruiter",
   company: "Origin Tek Solutions",
   summary:

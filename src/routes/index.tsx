@@ -577,8 +577,12 @@ function Experience() {
                   <p className="mt-2 text-sm font-medium uppercase tracking-[0.16em] text-muted-foreground">
                     {experience.durationLabel}
                   </p>
+                  <p className="mt-1 text-sm font-semibold text-cyan">{experience.totalLabel}</p>
                 </div>
-                <div className="min-w-0">
+                <div className="min-w-0 md:border-l md:border-border md:pl-12">
+                  <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                    {experience.currentLabel}
+                  </p>
                   <p className="flex items-center gap-2 text-sm font-semibold text-primary">
                     <Building2 className="h-4 w-4 shrink-0" /> {experience.company}
                   </p>
@@ -586,7 +590,9 @@ function Experience() {
                     <Briefcase className="hidden h-6 w-6 shrink-0 text-muted-foreground sm:block" />
                     {experience.role}
                   </h3>
-                  <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
+                </div>
+                <div className="min-w-0 border-t border-border pt-8 md:col-span-2">
+                  <p className="max-w-3xl text-base leading-relaxed text-muted-foreground">
                     {experience.summary}
                   </p>
                   <ul className="mt-6 flex flex-wrap gap-2">
@@ -599,6 +605,9 @@ function Experience() {
                       </li>
                     ))}
                   </ul>
+                  <p className="mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+                    {experience.tenureNote}
+                  </p>
                 </div>
               </div>
             </div>

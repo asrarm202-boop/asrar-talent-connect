@@ -20,3 +20,28 @@ describe("experience figure", () => {
     expect(site.seo.description).toContain("5+ years");
   });
 });
+
+// Owner's rule: 5+ years is total experience, kept distinct from tenure at Origin Tek Solutions.
+describe("total experience vs current company", () => {
+  it("labels 5+ years as total experience and never as time at Origin Tek Solutions", () => {
+    expect(site.experience.totalLabel).toMatch(/total/i);
+    expect(site.heroHighlights[0]?.label).toMatch(/total/i);
+    const copy = JSON.stringify(site);
+    expect(copy).not.toMatch(/at Origin Tek Solutions with 5\+/i);
+    expect(copy).not.toMatch(/5\+ years (at|with) Origin Tek/i);
+  });
+});
+
+describe("recruitment workflow", () => {
+  it("ends with Joining / Onboarding Follow-up", () => {
+    expect(site.recruitmentProcess.steps.at(-1)?.title).toBe("Joining / Onboarding Follow-up");
+  });
+});
+
+describe("technology directory", () => {
+  it("keeps all 31 domains and 446 skills and roles", () => {
+    const items = technologies.techCategories.flatMap((c) => c.groups.flatMap((g) => g.items));
+    expect(technologies.techCategories).toHaveLength(31);
+    expect(items).toHaveLength(446);
+  });
+});
