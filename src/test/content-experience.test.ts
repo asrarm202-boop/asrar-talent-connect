@@ -30,3 +30,29 @@ describe("technology directory", () => {
     expect(items).toHaveLength(446);
   });
 });
+
+// Owner's rule: recruitment services are strictly C2C and C2H; no W2 or full-time hiring.
+describe("recruitment services", () => {
+  it("offers only C2C (Corp-to-Corp) and C2H (Contract-to-Hire)", () => {
+    expect(site.services.items.map((s) => `${s.short} (${s.name})`)).toEqual([
+      "C2C (Corp-to-Corp)",
+      "C2H (Contract-to-Hire)",
+    ]);
+  });
+
+  it("never mentions W2 or full-time hiring", () => {
+    expect(JSON.stringify({ site, technologies })).not.toMatch(/\bW-?2\b|full[- ]?time/i);
+  });
+
+  it("highlights C2C and C2H in About, Expertise and Specializations", () => {
+    for (const text of [
+      site.about.paragraphs.join(" "),
+      site.about.focusAreas.join(" "),
+      site.coreExpertise.heading,
+      site.specializations.items.join(" "),
+    ]) {
+      expect(text).toMatch(/C2C/);
+      expect(text).toMatch(/C2H/);
+    }
+  });
+});
