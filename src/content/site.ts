@@ -97,8 +97,6 @@ export const specializations = {
     "US IT Recruitment",
     "Full-Cycle Recruitment",
     "Technical Talent Acquisition",
-    "Contract Recruitment",
-    "Direct Client Hiring",
     "Vendor Management",
     "Candidate Marketing",
     "Resume Screening",

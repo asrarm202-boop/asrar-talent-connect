@@ -44,6 +44,10 @@ describe("recruitment services", () => {
     expect(JSON.stringify({ site, technologies })).not.toMatch(/\bW-?2\b|full[- ]?time/i);
   });
 
+  it("never lists Contract Recruitment or Direct Client Hiring", () => {
+    expect(JSON.stringify({ site, technologies })).not.toMatch(/contract recruitment|direct client/i);
+  });
+
   it("highlights C2C and C2H in About, Expertise and Specializations", () => {
     for (const text of [
       site.about.paragraphs.join(" "),
