@@ -48,6 +48,7 @@ import {
   experience,
   hero,
   heroHighlights,
+  highlightedFunctions,
   navLinks,
   profile,
   recruitmentProcess,
@@ -332,7 +333,8 @@ function SectionHeading({ eyebrow, heading }: { eyebrow: string; heading: string
   );
 }
 
-const isService = (text: string) => services.items.some((s) => text.includes(s.short));
+const isService = (text: string) =>
+  services.items.some((s) => text.includes(s.short)) || highlightedFunctions.includes(text);
 
 function ServiceHighlights() {
   return (

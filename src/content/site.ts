@@ -43,6 +43,9 @@ export const services = {
   ],
 };
 
+// Recruitment functions shown highlighted wherever they appear in About and Specializations.
+export const highlightedFunctions = ["Candidate Sourcing", "Resume Screening", "Candidate Submissions"];
+
 export const about = {
   eyebrow: "About Me",
   heading: "A recruiter who understands technology and the people behind it.",
@@ -56,6 +59,9 @@ export const about = {
   focusAreas: [
     "C2C (Corp-to-Corp) Recruitment",
     "C2H (Contract-to-Hire) Recruitment",
+    "Candidate Sourcing",
+    "Resume Screening",
+    "Candidate Submissions",
     "US IT Recruitment",
     "Full-Cycle Technical Recruitment",
     "IT Talent Acquisition",
@@ -66,7 +72,6 @@ export const about = {
     "ATS Platforms & Recruitment Workflows",
     "Vendor & Client Communication",
     "Job Description Analysis",
-    "Candidate Submissions",
     "Interview Coordination",
     "Offer Follow-up",
     "Recruitment Pipeline Management",
@@ -94,12 +99,14 @@ export const specializations = {
   items: [
     "C2C (Corp-to-Corp) Recruitment",
     "C2H (Contract-to-Hire) Recruitment",
+    "Candidate Sourcing",
+    "Resume Screening",
+    "Candidate Submissions",
     "US IT Recruitment",
     "Full-Cycle Recruitment",
     "Technical Talent Acquisition",
     "Vendor Management",
     "Candidate Marketing",
-    "Resume Screening",
     "Boolean Search",
     "X-Ray Search",
     "LinkedIn Sourcing",
@@ -107,11 +114,8 @@ export const specializations = {
     "ATS Management",
     "Job Description Analysis",
     "Interview Scheduling",
-    "Submission Management",
     "Rate Confirmation",
     "Candidate Follow-up",
-    "Work Authorization Coordination",
-    "Visa Category Coordination",
     "Recruitment Pipeline Management",
     "Stakeholder Communication",
   ],

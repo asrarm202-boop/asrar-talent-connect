@@ -60,3 +60,22 @@ describe("recruitment services", () => {
     }
   });
 });
+
+// Owner's rule: no visa status or work authorization reference appears anywhere.
+describe("visa and work authorization", () => {
+  it("never mentions visa status or work authorization", () => {
+    expect(JSON.stringify({ site, technologies })).not.toMatch(
+      /visa|work authori[sz]ation|\bH-?1-?B\b|\bH-?4\b|\bEAD\b|\bOPT\b|\bGC\b|green card|\bUSC\b|US citizen/i,
+    );
+  });
+});
+
+describe("highlighted recruitment functions", () => {
+  it("highlights candidate sourcing, resume screening and candidate submissions in About and Specializations", () => {
+    expect(site.highlightedFunctions).toEqual(["Candidate Sourcing", "Resume Screening", "Candidate Submissions"]);
+    for (const fn of site.highlightedFunctions) {
+      expect(site.about.focusAreas).toContain(fn);
+      expect(site.specializations.items).toContain(fn);
+    }
+  });
+});
