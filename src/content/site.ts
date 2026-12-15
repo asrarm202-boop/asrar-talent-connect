@@ -15,7 +15,7 @@ export const profile = {
 export const seo = {
   title: "Muhammad Asrar Ali | Lead Technical Recruiter | US IT Recruitment | Talent Acquisition",
   description:
-    "Muhammad Asrar Ali is a Lead Technical Recruiter at Origin Tek Solutions, working in US IT recruitment, technical sourcing, screening and talent acquisition, offering C2C (Corp-to-Corp) and C2H (Contract-to-Hire) recruitment services.",
+    "Muhammad Asrar Ali is a Lead Technical Recruiter at Origin Tek Solutions, working in US IT recruitment, technical sourcing, screening and talent acquisition.",
 };
 
 export const hero = {
@@ -30,42 +30,36 @@ export const hero = {
 export const heroHighlights = [
   { value: "US IT", label: "Recruitment focus" },
   { value: "Full-Cycle", label: "Recruitment delivery" },
-  { value: "C2C & C2H", label: "Recruitment services" },
 ];
 
-// The only recruitment services offered. Do not add other hiring models here.
-export const services = {
-  label: "Recruitment Services",
-  note: "My recruitment services are focused on two hiring models.",
-  items: [
-    { short: "C2C", name: "Corp-to-Corp", description: "Corp-to-Corp recruitment for US IT roles." },
-    { short: "C2H", name: "Contract-to-Hire", description: "Contract-to-Hire recruitment for US IT roles." },
-  ],
-};
-
-// Recruitment functions shown highlighted wherever they appear in About and Specializations.
-export const highlightedFunctions = ["Candidate Sourcing", "Resume Screening", "Candidate Submissions"];
+// Professional focus areas, shown highlighted wherever they appear in About and Specializations.
+export const highlightedFunctions = [
+  "US IT Recruitment",
+  "Technical Candidate Sourcing",
+  "Resume Screening",
+  "Candidate Marketing",
+  "Candidate Submissions",
+  "Vendor Coordination",
+];
 
 export const about = {
   eyebrow: "About Me",
   heading: "A recruiter who understands technology and the people behind it.",
   paragraphs: [
     "I'm Muhammad Asrar Ali, a Lead Technical Recruiter at Origin Tek Solutions, working in US IT recruitment and IT talent acquisition.",
-    "My recruitment services are C2C (Corp-to-Corp) and C2H (Contract-to-Hire).",
     "I work across the full recruitment cycle: analyzing job descriptions, sourcing and screening technical talent, evaluating resumes, marketing candidates, managing submissions and coordinating interviews through to offer follow-up.",
     "My approach combines Boolean and X-Ray searches, ATS platforms and structured recruitment workflows with clear vendor and client communication and lasting candidate relationships, so every recruitment pipeline stays organized and moving.",
   ],
   focusHeading: "What I cover",
   focusAreas: [
-    "C2C (Corp-to-Corp) Recruitment",
-    "C2H (Contract-to-Hire) Recruitment",
-    "Candidate Sourcing",
-    "Resume Screening",
-    "Candidate Submissions",
     "US IT Recruitment",
+    "Technical Candidate Sourcing",
+    "Resume Screening",
+    "Candidate Marketing",
+    "Candidate Submissions",
+    "Vendor Coordination",
     "Full-Cycle Technical Recruitment",
     "IT Talent Acquisition",
-    "Technical Sourcing & Screening",
     "Candidate Relationship Management",
     "Resume Evaluation",
     "Boolean & X-Ray Searches",
@@ -80,7 +74,7 @@ export const about = {
 
 export const coreExpertise = {
   eyebrow: "Core Expertise",
-  heading: "Recruitment skills for US IT hiring, across C2C and C2H.",
+  heading: "Recruitment skills for US IT hiring.",
   items: [
     { title: "US IT Recruitment", description: "Hiring for technology roles across the US IT market." },
     { title: "Technical Recruiting", description: "Understanding technical requirements and the skills behind them." },
@@ -95,18 +89,16 @@ export const coreExpertise = {
 
 export const specializations = {
   eyebrow: "Recruitment Specializations",
-  heading: "C2C and C2H recruitment, and the functions behind them.",
+  heading: "Sourcing, screening, marketing and submissions for US IT roles.",
   items: [
-    "C2C (Corp-to-Corp) Recruitment",
-    "C2H (Contract-to-Hire) Recruitment",
-    "Candidate Sourcing",
-    "Resume Screening",
-    "Candidate Submissions",
     "US IT Recruitment",
+    "Technical Candidate Sourcing",
+    "Resume Screening",
+    "Candidate Marketing",
+    "Candidate Submissions",
+    "Vendor Coordination",
     "Full-Cycle Recruitment",
     "Technical Talent Acquisition",
-    "Vendor Management",
-    "Candidate Marketing",
     "Boolean Search",
     "X-Ray Search",
     "LinkedIn Sourcing",

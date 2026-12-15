@@ -53,7 +53,6 @@ import {
   profile,
   recruitmentProcess,
   seo,
-  services,
   socialHeading,
   specializations,
   strengths,
@@ -333,35 +332,7 @@ function SectionHeading({ eyebrow, heading }: { eyebrow: string; heading: string
   );
 }
 
-const isService = (text: string) =>
-  services.items.some((s) => text.includes(s.short)) || highlightedFunctions.includes(text);
-
-function ServiceHighlights() {
-  return (
-    <Reveal delay={80}>
-      <div className="mt-10">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-cyan">{services.label}</p>
-        <p className="mt-2 text-sm text-muted-foreground sm:text-base">{services.note}</p>
-        <ul className="mt-5 grid gap-4 sm:grid-cols-2">
-          {services.items.map((s) => (
-            <li
-              key={s.short}
-              className="glass flex items-center gap-4 rounded-2xl border border-primary/50 p-5 shadow-glow sm:p-6"
-            >
-              <span className="shrink-0 font-display text-3xl font-semibold text-gradient sm:text-4xl">
-                {s.short}
-              </span>
-              <div className="min-w-0">
-                <h3 className="text-base font-semibold sm:text-lg">{s.name}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
-              </div>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </Reveal>
-  );
-}
+const isHighlighted = (text: string) => highlightedFunctions.includes(text);
 
 function About() {
   return (
@@ -384,7 +355,7 @@ function About() {
               {about.focusAreas.map((f) => (
                 <li
                   key={f}
-                  className={`flex items-start gap-3 text-sm text-foreground ${isService(f) ? "font-semibold text-cyan" : "font-medium"}`}
+                  className={`flex items-start gap-3 text-sm text-foreground ${isHighlighted(f) ? "font-semibold text-cyan" : "font-medium"}`}
                 >
                   <CheckCircle2 className="mt-0.5 h-4.5 w-4.5 shrink-0 text-cyan" />
                   {f}
@@ -403,7 +374,6 @@ function CoreExpertise() {
     <section id="expertise" className="border-t border-border bg-surface-deep py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow={coreExpertise.eyebrow} heading={coreExpertise.heading} />
-        <ServiceHighlights />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {coreExpertise.items.map((item, i) => {
             const Icon = expertiseIcons[i % expertiseIcons.length] ?? Layers;
@@ -473,7 +443,7 @@ function Specializations() {
             {specializations.items.map((item) => (
               <li
                 key={item}
-                className={`flex items-center gap-3 rounded-xl border px-4 py-3.5 text-sm text-foreground transition-colors duration-300 hover:border-primary/50 sm:text-base ${isService(item) ? "border-primary/60 bg-primary/10 font-semibold shadow-glow" : "border-border bg-card font-medium"}`}
+                className={`flex items-center gap-3 rounded-xl border px-4 py-3.5 text-sm text-foreground transition-colors duration-300 hover:border-primary/50 sm:text-base ${isHighlighted(item) ? "border-primary/60 bg-primary/10 font-semibold shadow-glow" : "border-border bg-card font-medium"}`}
               >
                 <CheckCircle2 className="h-5 w-5 shrink-0 text-cyan" />
                 <span className="min-w-0">{item}</span>

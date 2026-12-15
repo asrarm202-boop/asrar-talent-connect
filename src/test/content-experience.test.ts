@@ -31,33 +31,12 @@ describe("technology directory", () => {
   });
 });
 
-// Owner's rule: recruitment services are strictly C2C and C2H; no W2 or full-time hiring.
-describe("recruitment services", () => {
-  it("offers only C2C (Corp-to-Corp) and C2H (Contract-to-Hire)", () => {
-    expect(site.services.items.map((s) => `${s.short} (${s.name})`)).toEqual([
-      "C2C (Corp-to-Corp)",
-      "C2H (Contract-to-Hire)",
-    ]);
-  });
-
-  it("never mentions W2 or full-time hiring", () => {
-    expect(JSON.stringify({ site, technologies })).not.toMatch(/\bW-?2\b|full[- ]?time/i);
-  });
-
-  it("never lists Contract Recruitment or Direct Client Hiring", () => {
-    expect(JSON.stringify({ site, technologies })).not.toMatch(/contract recruitment|direct client/i);
-  });
-
-  it("highlights C2C and C2H in About, Expertise and Specializations", () => {
-    for (const text of [
-      site.about.paragraphs.join(" "),
-      site.about.focusAreas.join(" "),
-      site.coreExpertise.heading,
-      site.specializations.items.join(" "),
-    ]) {
-      expect(text).toMatch(/C2C/);
-      expect(text).toMatch(/C2H/);
-    }
+// Owner's rule: no hiring model (C2C, C2H, W2, full-time) appears anywhere.
+describe("hiring models", () => {
+  it("never mentions C2C, C2H, W2 or full-time hiring", () => {
+    expect(JSON.stringify({ site, technologies })).not.toMatch(
+      /\bC2C\b|\bC2H\b|corp[- ]to[- ]corp|contract[- ]to[- ]hire|\bW-?2\b|full[- ]?time|contract recruitment|direct client/i,
+    );
   });
 });
 
@@ -70,9 +49,17 @@ describe("visa and work authorization", () => {
   });
 });
 
-describe("highlighted recruitment functions", () => {
-  it("highlights candidate sourcing, resume screening and candidate submissions in About and Specializations", () => {
-    expect(site.highlightedFunctions).toEqual(["Candidate Sourcing", "Resume Screening", "Candidate Submissions"]);
+// Owner's rule: the professional focus is these six areas.
+describe("professional focus", () => {
+  it("highlights the six focus areas in About and Specializations", () => {
+    expect(site.highlightedFunctions).toEqual([
+      "US IT Recruitment",
+      "Technical Candidate Sourcing",
+      "Resume Screening",
+      "Candidate Marketing",
+      "Candidate Submissions",
+      "Vendor Coordination",
+    ]);
     for (const fn of site.highlightedFunctions) {
       expect(site.about.focusAreas).toContain(fn);
       expect(site.specializations.items).toContain(fn);
