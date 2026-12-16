@@ -31,4 +31,5 @@ use the editor.
 
 ## Project rules
 - All visible site copy and contact details live in `src/content/site.ts`; components read from it and hold no hard-coded text. Why: the owner wants every section editable in one place.
-- The site is dark-only: dark values sit on `:root` in `src/styles.css`, no theme toggle. Why: the brand is navy/black.
+- Themes are a `data-theme` attribute on `<html>`; each theme's colors are a `[data-theme="<id>"]` block in `src/styles.css`, listed in `themeStudio` in `src/content/site.ts`. Components use only semantic tokens, never a per-theme class. Why: every theme must restyle every section.
+- Decorative motion lives in `src/styles.css` classes (`fx-card`, `fx-spot`, `btn-shine`, `fx-section`, `live-bg`) and is switched off under `prefers-reduced-motion`. Why: one place to tune performance and accessibility.

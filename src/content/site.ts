@@ -247,3 +247,23 @@ export const socialLinks: { label: string; icon: "linkedin" | "instagram" | "sna
 ];
 
 export const socialHeading = "Find me on";
+
+// Live Theme Studio: the floating theme switcher. Each "id" matches a [data-theme="..."] block
+// of colors in src/styles.css; change the names here and the colors there.
+export const themeStudio = {
+  buttonText: "Themes",
+  buttonLabel: "Open Live Theme Studio",
+  heading: "Live Theme Studio",
+  closeLabel: "Close theme studio",
+  storageKey: "atc-theme",
+  defaultTheme: "cyber",
+  themes: [
+    { id: "purple", label: "Purple Neon" },
+    { id: "cyber", label: "Cyber Cyan" },
+    { id: "emerald", label: "Emerald Glow" },
+    { id: "crimson", label: "Crimson Red" },
+    { id: "gold", label: "Premium Gold" },
+    { id: "ice", label: "Ice Blue" },
+    { id: "light", label: "Pure Light" },
+  ],
+};
