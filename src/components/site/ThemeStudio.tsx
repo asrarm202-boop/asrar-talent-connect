@@ -52,7 +52,7 @@ export function ThemeStudio() {
       {open && (
         <div
           id="theme-studio-panel"
-          className="animate-fade-up absolute bottom-full left-0 mb-3 w-64 rounded-2xl border border-primary/30 bg-popover/95 p-4 shadow-card backdrop-blur-xl [animation-duration:0.3s]"
+          className="animate-fade-up absolute bottom-full left-0 mb-3 max-h-[calc(100dvh-7rem)] w-72 max-w-[calc(100vw-2.5rem)] overflow-y-auto rounded-2xl border border-primary/30 bg-popover/95 p-4 shadow-card backdrop-blur-xl [animation-duration:0.3s]"
         >
           <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2">
             <p className="font-display text-sm font-semibold text-foreground">
@@ -67,7 +67,11 @@ export function ThemeStudio() {
               <X className="h-4 w-4" />
             </button>
           </div>
-          <div role="radiogroup" aria-label={themeStudio.heading} className="mt-3 grid gap-1.5">
+          <div
+            role="radiogroup"
+            aria-label={themeStudio.heading}
+            className="mt-3 grid grid-cols-2 gap-2"
+          >
             {themeStudio.themes.map((theme) => {
               const selected = active === theme.id;
               return (
@@ -78,20 +82,36 @@ export function ThemeStudio() {
                   aria-checked={selected}
                   onClick={() => choose(theme.id)}
                   className={cn(
-                    "grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-xl border px-2.5 py-2 text-left text-sm font-medium text-foreground transition-colors focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-primary/40",
+                    "rounded-xl border p-1.5 text-left transition-[border-color,background-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 active:scale-95 focus-visible:outline-hidden focus-visible:ring-3 focus-visible:ring-primary/40",
                     selected
-                      ? "border-primary/60 bg-primary/10"
-                      : "border-transparent hover:border-border hover:bg-accent",
+                      ? "theme-pop border-primary bg-primary/10 shadow-glow"
+                      : "border-border hover:border-primary/50 hover:bg-accent",
                   )}
                 >
+                  {/* Thumbnail: painted with that theme's own colors. */}
                   <span
                     data-theme={theme.id}
-                    className="block h-7 w-7 shrink-0 rounded-full border border-border bg-background p-1"
+                    className="relative block h-14 overflow-hidden rounded-lg border border-border bg-background"
+                    aria-hidden="true"
                   >
-                    <span className="block h-full w-full rounded-full bg-gradient-primary" />
+                    <span className="absolute -right-3 -top-4 h-12 w-12 rounded-full bg-primary-glow/50 blur-md" />
+                    <span className="absolute -bottom-4 -left-2 h-10 w-10 rounded-full bg-cyan/40 blur-md" />
+                    <span className="absolute left-2 top-2 h-1.5 w-12 rounded-full bg-gradient-primary" />
+                    <span className="absolute left-2 top-5 h-1 w-8 rounded-full bg-muted-foreground/60" />
+                    <span className="absolute bottom-2 left-2 h-3 w-7 rounded-full bg-gradient-primary" />
+                    <span className="absolute bottom-2 right-2 h-5 w-5 rounded-full border border-cyan bg-card" />
                   </span>
-                  <span className="min-w-0 truncate">{theme.label}</span>
-                  {selected && <Check className="h-4 w-4 shrink-0 text-cyan" aria-hidden="true" />}
+                  <span className="mt-1.5 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-1 px-0.5">
+                    <span className="min-w-0 truncate text-xs font-semibold text-foreground">
+                      {theme.label}
+                    </span>
+                    {selected && (
+                      <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-gradient-primary text-primary-foreground">
+                        <Check className="h-3 w-3" aria-hidden="true" />
+                        <span className="sr-only">{themeStudio.activeLabel}</span>
+                      </span>
+                    )}
+                  </span>
                 </button>
               );
             })}

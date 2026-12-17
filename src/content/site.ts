@@ -19,7 +19,8 @@ export const seo = {
 };
 
 export const hero = {
-  primaryCta: "Explore My Expertise",
+  greeting: "Hi, I'm",
+  primaryCta: "Explore My Portfolio",
   secondaryCta: "Contact Me",
   linkedinCta: "View My LinkedIn",
   linkedinUrl: "https://www.linkedin.com/in/muhammad-asrar-ali-57a942298/",
@@ -255,9 +256,11 @@ export const themeStudio = {
   buttonLabel: "Open Live Theme Studio",
   heading: "Live Theme Studio",
   closeLabel: "Close theme studio",
+  activeLabel: "Active",
   storageKey: "atc-theme",
-  defaultTheme: "cyber",
+  defaultTheme: "plasma",
   themes: [
+    { id: "plasma", label: "Live Plasma" },
     { id: "purple", label: "Purple Neon" },
     { id: "cyber", label: "Cyber Cyan" },
     { id: "emerald", label: "Emerald Glow" },

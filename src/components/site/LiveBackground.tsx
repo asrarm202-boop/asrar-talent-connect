@@ -167,6 +167,8 @@ export function LiveBackground() {
 
   return (
     <div className="live-bg" aria-hidden="true">
+      <div className="bg-plasma bg-plasma-1" />
+      <div className="bg-plasma bg-plasma-2" />
       <div className="live-bg-grid-mask">
         <div className="live-bg-grid" />
       </div>

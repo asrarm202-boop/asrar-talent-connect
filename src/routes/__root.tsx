@@ -12,6 +12,10 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { themeStudio } from "../content/site";
+
+// Runs before the first paint so a returning visitor never sees the wrong theme flash.
+const themeScript = `try{var t=localStorage.getItem(${JSON.stringify(themeStudio.storageKey)});if(${JSON.stringify(themeStudio.themes.map((x) => x.id))}.indexOf(t)>-1)document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
 
 function NotFoundComponent() {
   return (
@@ -111,8 +115,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme={themeStudio.defaultTheme} suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <HeadContent />
       </head>
       <body>
